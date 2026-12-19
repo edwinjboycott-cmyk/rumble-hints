@@ -1,0 +1,19 @@
+{
+  "goldCount": 8,
+  "zapCount": 3,
+  "batteries": 7,
+  "maxNumber": 4,
+  "bonusPick": true,
+  "rumbleHints": true,
+  "rumbleStrength": 0.9,
+  "pointsGold": 10,
+  "pointsWin": 50,
+  "pointsPerBattery": 20,
+  "matchBoards": 3,
+  "volume": 0.4,
+  "p1Color": "#35d0ff",
+  "p2Color": "#ff8a3d",
+  "goldColor": "#ffcf3a",
+  "zapColor": "#ff3b5c",
+  "bgColor": "#07131f"
+}
